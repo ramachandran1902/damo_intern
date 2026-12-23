@@ -1,0 +1,42 @@
+
+body {
+  margin: 0;
+  background: #0f172a;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.dashboard {
+  padding: 40px;
+}
+
+.health-card {
+  background: #1e293b;
+  padding: 25px;
+  border-radius: 12px;
+  max-width: 450px;
+  margin-top: 30px;
+}
+
+.online {
+  color: #22c55e;
+}
+
+.offline {
+  color: #ef4444;
+}
+
+.test-btn {
+  background: #3b82f6;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 16px;
+  font-size: 14px;
+}
+
+.test-btn:hover {
+  background: #2563eb;
+}
